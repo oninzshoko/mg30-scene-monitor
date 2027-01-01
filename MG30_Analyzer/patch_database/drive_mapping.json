@@ -1,0 +1,40 @@
+{
+  "status": "static_model_table_from_project_source",
+  "notes": "EFX block model numbers and names match src/Mg30Protocol.cpp and the community protocol notes (firmware 5.0.2 + GEN2). Drive artwork listed here is the recreated placeholder icon in src/DriveIcons.h, NOT NUX artwork.",
+  "category": "EFX (drive block, block index 2, switch CC 2)",
+  "drive_models": [
+    {"model_id": 1, "name": "Distortion+", "firmware": "V5", "params_known": ["output", "sensitivity"], "icon_var": "kIconDistortionPlus", "artwork": "recreated"},
+    {"model_id": 2, "name": "RC Boost", "firmware": "V5", "params_known": ["gain", "volume", "bass", "treble"], "icon_var": "kIconRcBoost", "artwork": "recreated"},
+    {"model_id": 3, "name": "AC Boost", "firmware": "V5", "params_known": ["gain", "volume", "bass", "treble"], "icon_var": "kIconAcBoost", "artwork": "recreated"},
+    {"model_id": 4, "name": "Dist One", "firmware": "V5", "params_known": ["level", "tone", "drive"], "icon_var": "kIconDistOne", "artwork": "recreated"},
+    {"model_id": 5, "name": "T Scream", "firmware": "V5", "params_known": ["drive", "tone", "level"], "icon_var": "kIconTScream", "artwork": "recreated"},
+    {"model_id": 6, "name": "Blues Drv", "firmware": "V5", "params_known": ["level", "tone", "gain"], "icon_var": "kIconBluesDrv", "artwork": "recreated"},
+    {"model_id": 7, "name": "Morning Drv", "firmware": "V5", "params_known": ["volume", "drive", "tone"], "icon_var": "kIconMorningDrv", "artwork": "recreated"},
+    {"model_id": 8, "name": "Eat Dist", "firmware": "V5", "params_known": ["distortion", "filter", "volume"], "icon_var": "kIconEatDist", "artwork": "recreated"},
+    {"model_id": 9, "name": "Red Dirt", "firmware": "V5", "params_known": ["drive", "tone", "level"], "icon_var": "kIconRedDirt", "artwork": "recreated"},
+    {"model_id": 10, "name": "Crunch", "firmware": "V5", "params_known": ["volume", "tone", "gain"], "icon_var": "kIconCrunch", "artwork": "recreated"},
+    {"model_id": 11, "name": "Muff Fuzz", "firmware": "V5", "params_known": ["volume", "tone", "sustain"], "icon_var": "kIconMuffFuzz", "artwork": "recreated"},
+    {"model_id": 12, "name": "Katana", "firmware": "V5", "params_known": ["boost", "volume"], "icon_var": "kIconKatana", "artwork": "recreated"},
+    {"model_id": 13, "name": "ST Singer", "firmware": "V5", "params_known": ["volume", "gain", "filter"], "icon_var": "kIconStSinger", "artwork": "recreated"},
+    {"model_id": 14, "name": "Red Fuzz", "firmware": "V5", "params_known": ["gain", "tone", "output"], "icon_var": "kIconRedFuzz", "artwork": "recreated"},
+    {"model_id": 15, "name": "Touch Wah", "firmware": "V5", "params_known": ["mode", "decay", "sens", "updown", "level"], "icon_var": "kIconTouchWah", "artwork": "recreated"},
+    {"model_id": 16, "name": "FULL-OD HP", "firmware": "GEN2", "params_known": null, "icon_var": "kIconFullOdHp", "artwork": "recreated"},
+    {"model_id": 17, "name": "HORSEMAN", "firmware": "GEN2", "params_known": null, "icon_var": "kIconHorseman", "artwork": "recreated"},
+    {"model_id": 18, "name": "NOB ODR", "firmware": "GEN2", "params_known": null, "icon_var": "kIconNobOdr", "artwork": "recreated"},
+    {"model_id": 19, "name": "RIV BLUEFLOG COMBO", "firmware": "GEN2", "params_known": null, "icon_var": "kIconRivBlueflog", "artwork": "recreated"},
+    {"model_id": 20, "name": "TURBO OD", "firmware": "GEN2", "params_known": null, "icon_var": "kIconTurboOd", "artwork": "recreated"}
+  ],
+  "params_note": "params_known comes from the community protocol notes (bprofitt/nux_gen2_mcp docs/PROTOCOL.md, reverse engineered on firmware 5.0.2). Knob values are not decoded from SysEx yet.",
+  "eq_models": [
+    {"model_id": 1, "name": "6-Band"},
+    {"model_id": 2, "name": "Align"},
+    {"model_id": 3, "name": "10-Band"},
+    {"model_id": 4, "name": "Para"}
+  ],
+  "switch4": {
+    "name": "EQ",
+    "captured_cc": 4,
+    "values": {"on": 1, "off": 65},
+    "note": "Value = EQ model + 0x40 when off. Does not change the scene."
+  }
+}

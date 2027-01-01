@@ -1,0 +1,69 @@
+{
+  "status": "research_only_device_not_connected",
+  "notes": "Known resources for the NUX MG-30 data project. Nothing in this list was downloaded or extracted in this session.",
+  "resources": [
+    {
+      "name": "MG-30 USB MIDI SysEx preset read",
+      "type": "device_protocol",
+      "source": "reverse engineered (community) on firmware 5.0.2 / GEN2",
+      "used_by": "src/Mg30Protocol.cpp, tools/mg30_dump.py",
+      "gives": ["preset name", "block models and on/off", "signal chain order", "per scene (part 0..2)"],
+      "does_not_give": ["knob values (not decoded yet)", "artwork", "distinction factory vs user preset"],
+      "status": "verified on this device for edit buffer (0x0C); stored preset (0x0B) all-slot read not run yet"
+    },
+    {
+      "name": "Chocolate Plus BLE MIDI to ESP32",
+      "type": "device_protocol",
+      "source": "captured on this board",
+      "gives": ["CC 80 = 0/1/2 scene 1/2/3", "CC 4 = 1 (EQ on) / 65 (EQ off)", "Program Change when preset changes (from controller)"],
+      "does_not_give": ["drive model", "EQ model", "scene state read-back"],
+      "status": "verified by serial capture"
+    },
+    {
+      "name": "NUX MG-30 firmware V5.0.2 / GEN2 V1.0.5 (.bin in ZIP)",
+      "type": "official_firmware",
+      "source": "https://www.nux.us/blogs/support/mg-30-support-hub",
+      "gives": "unknown",
+      "artwork_extraction": "unknown - not downloaded, not inspected",
+      "preset_data": "unknown - not inspected",
+      "status": "not inspected"
+    },
+    {
+      "name": "NUX QuickTone editor V2.4.12.27 (V5) / V2.6.7.16 (GEN2)",
+      "type": "official_software",
+      "source": "https://www.nux.us/blogs/support/mg-30-support-hub",
+      "gives": "unknown",
+      "artwork_extraction": "unknown - not downloaded, not inspected",
+      "status": "not inspected"
+    },
+    {
+      "name": "nux_gen2_mcp protocol docs (bprofitt)",
+      "type": "open_source_docs",
+      "source": "https://github.com/bprofitt/nux_gen2_mcp/blob/main/docs/PROTOCOL.md",
+      "gives": ["SysEx request and reply layout", "block switch CC list", "EFX model names 1..15 and knob names"],
+      "status": "read"
+    },
+    {
+      "name": "NUXFootSwitch protocol docs (naikel)",
+      "type": "open_source_docs",
+      "source": "https://github.com/naikel/NUXFootSwitch/blob/main/docs/Protocol.md",
+      "gives": ["0x0B scene saved data", "0x0C scene current data", "0x15 reports preset and scene numbers"],
+      "status": "reported by web research, not read in full"
+    },
+    {
+      "name": "nux-mg30-mcp (voronkovd)",
+      "type": "open_source_tool",
+      "source": "https://github.com/voronkovd/nux-mg30-mcp",
+      "gives": ["preset list/read/backup/restore over MIDI", "model names", "knob CC list"],
+      "status": "reported by web research, not read in full"
+    },
+    {
+      "name": "Recreated pedal icons",
+      "type": "local_project_artwork",
+      "source": "tools/icons/drive_sheet.jpg, tools/icons/gen2_sheet.jpg -> tools/make_icons.py -> src/DriveIcons.h",
+      "gives": "20 drive icons + 1 EQ icon, 64x64 RGB565",
+      "authenticity": "recreated placeholder artwork, NOT NUX artwork",
+      "status": "in use by the ESP32 display"
+    }
+  ]
+}

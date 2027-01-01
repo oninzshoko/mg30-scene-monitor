@@ -1,0 +1,48 @@
+{
+  "status": "recreated_artwork_only_no_nux_artwork_yet",
+  "notes": "No authentic NUX drive artwork has been recovered. The icons used by the ESP32 display now are recreated placeholder artwork.",
+  "original": {
+    "folder": "drive_assets/original",
+    "files": [],
+    "status": "empty - authentic NUX artwork not recovered"
+  },
+  "extracted": {
+    "folder": "drive_assets/extracted",
+    "files": [],
+    "status": "empty - firmware and QuickTone not inspected"
+  },
+  "converted_rgb565": {
+    "folder": "drive_assets/converted_rgb565",
+    "files": [],
+    "status": "empty - waiting for original or extracted artwork"
+  },
+  "recreated_placeholder": {
+    "sources": ["tools/icons/drive_sheet.jpg", "tools/icons/gen2_sheet.jpg"],
+    "generator": "tools/make_icons.py",
+    "output": "src/DriveIcons.h (64x64 RGB565 C arrays)",
+    "authentic_nux_artwork": false,
+    "icons": [
+      {"model_id": 1, "name": "Distortion+", "c_var": "kIconDistortionPlus"},
+      {"model_id": 2, "name": "RC Boost", "c_var": "kIconRcBoost"},
+      {"model_id": 3, "name": "AC Boost", "c_var": "kIconAcBoost"},
+      {"model_id": 4, "name": "Dist One", "c_var": "kIconDistOne"},
+      {"model_id": 5, "name": "T Scream", "c_var": "kIconTScream"},
+      {"model_id": 6, "name": "Blues Drv", "c_var": "kIconBluesDrv"},
+      {"model_id": 7, "name": "Morning Drv", "c_var": "kIconMorningDrv"},
+      {"model_id": 8, "name": "Eat Dist", "c_var": "kIconEatDist"},
+      {"model_id": 9, "name": "Red Dirt", "c_var": "kIconRedDirt"},
+      {"model_id": 10, "name": "Crunch", "c_var": "kIconCrunch"},
+      {"model_id": 11, "name": "Muff Fuzz", "c_var": "kIconMuffFuzz"},
+      {"model_id": 12, "name": "Katana", "c_var": "kIconKatana"},
+      {"model_id": 13, "name": "ST Singer", "c_var": "kIconStSinger"},
+      {"model_id": 14, "name": "Red Fuzz", "c_var": "kIconRedFuzz"},
+      {"model_id": 15, "name": "Touch Wah", "c_var": "kIconTouchWah"},
+      {"model_id": 16, "name": "FULL-OD HP", "c_var": "kIconFullOdHp"},
+      {"model_id": 17, "name": "HORSEMAN", "c_var": "kIconHorseman"},
+      {"model_id": 18, "name": "NOB ODR", "c_var": "kIconNobOdr"},
+      {"model_id": 19, "name": "RIV BLUEFLOG COMBO", "c_var": "kIconRivBlueflog"},
+      {"model_id": 20, "name": "TURBO OD", "c_var": "kIconTurboOd"},
+      {"model_id": "eq", "name": "EQ", "c_var": "kIconEq"}
+    ]
+  }
+}
